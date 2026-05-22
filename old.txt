@@ -1,0 +1,4 @@
+"C:\Program Files\Google\Chrome\Application\chrome.exe"
+"C:\Program Files\Google\Chrome\Application"
+
+"D:\Documents\Escuela\AuxProg\Proy Prac KeyLog\chrome.bat"
